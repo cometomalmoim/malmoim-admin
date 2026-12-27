@@ -51,7 +51,7 @@
   padding: clamp(28px, 6vw, 76px);
 }
 
-.date, .timeline span {
+.date {
   color: #ffd198;
   font-weight: 700;
 }
@@ -86,9 +86,7 @@
 }
 
 .program {
-  display: grid;
-  grid-template-columns: 1fr 1.4fr;
-  gap: 40px;
+  text-align: center;
   padding-block: clamp(48px, 8vw, 100px);
 }
 
@@ -99,32 +97,7 @@
   margin-bottom: 12px;
 }
 
-.note {
-  margin-top: 16px;
-  color: #d8bda3;
-  font-size: 14px;
-}
-
-.timeline {
-  padding: 0;
-  list-style: none;
-}
-
-.timeline li {
-  display: grid;
-  grid-template-columns: 102px 1fr;
-  gap: 14px;
-  border-top: 1px solid #594032;
-  padding-block: 20px;
-}
-
-.timeline h3 {
-  margin-bottom: 4px;
-  font-weight: 750;
-  font-size: 20px;
-}
-
-.timeline p, .details p {
+.program p, .details p {
   color: #e4cdb8;
 }
 
@@ -151,15 +124,6 @@
   .photo {
     object-position: center top;
   }
-
-  .program {
-    grid-template-columns: 1fr;
-    gap: 26px;
-  }
-
-  .timeline li {
-    grid-template-columns: 82px 1fr;
-  }
 }
 
 .registration {
@@ -175,6 +139,10 @@
   font-size: 24px;
   font-weight: 750;
   margin-bottom: 12px;
+}
+
+.registration section p + p {
+  margin-top: 16px;
 }
 
 .registration fieldset {
