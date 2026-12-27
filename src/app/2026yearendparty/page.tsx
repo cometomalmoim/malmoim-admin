@@ -1,3 +1,4 @@
+import { EventRegistrationForm } from "@/components/event-registration-form";
 import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
@@ -57,7 +58,8 @@ export default function YearEndParty() {
       </section>
       <section className={styles.details} id="details">
         <h2>참여 안내</h2>
-        <p>시작 시각, 장소, 참가비, 신청 방법은 추후 안내 예정이에요.</p>
+        <p>시작 시각, 장소, 참가비는 추후 안내 예정이에요. 참가 확정은 별도로 안내합니다.</p>
+        <div className={styles.registration}><EventRegistrationForm slug="yearend-2026" /></div>
         <a className={styles.button} href="https://www.instagram.com/cometomalmoim/">말모임 인스타그램 <span aria-hidden="true">↗</span></a>
       </section>
     </main>

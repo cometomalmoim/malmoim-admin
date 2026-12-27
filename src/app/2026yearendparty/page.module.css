@@ -161,3 +161,61 @@
     grid-template-columns: 82px 1fr;
   }
 }
+
+.registration {
+  max-width: 540px;
+  margin: 24px auto 0;
+  padding: clamp(18px, 4vw, 32px);
+  border: 1px solid #594032;
+  border-radius: 20px;
+  text-align: left;
+}
+
+.registration h3 {
+  font-size: 24px;
+  font-weight: 750;
+  margin-bottom: 12px;
+}
+
+.registration fieldset {
+  display: grid;
+  gap: 16px;
+  border: 0;
+  min-width: 0;
+  padding: 0;
+}
+
+.registration label {
+  display: grid;
+  gap: 6px;
+}
+
+.registration input:not([type="checkbox"]), .registration select {
+  width: 100%;
+  min-height: 44px;
+  padding: 8px 12px;
+  border: 1px solid #987359;
+  border-radius: 8px;
+  background: #fff3e0;
+  color: #261709;
+}
+
+.registration label:has(input[type="checkbox"]) {
+  grid-template-columns: auto 1fr;
+  align-items: center;
+}
+
+.registration button {
+  min-height: 44px;
+  padding: 8px 18px;
+  border-radius: 100px;
+  background: #ffd198;
+  color: #261709;
+  font-weight: 750;
+  cursor: pointer;
+}
+
+.registration button:disabled {
+  opacity: .65;
+  cursor: default;
+}
