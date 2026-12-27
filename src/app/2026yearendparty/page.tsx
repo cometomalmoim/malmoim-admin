@@ -9,6 +9,17 @@ export const metadata: Metadata = {
   description: "12월 31일 오후 8시부터 10시까지 함께하는 말모임 송년회.",
 };
 
+const schedule = [
+  ["20:00–20:10", "10분"],
+  ["20:10–20:30", "20분"],
+  ["20:30–20:50", "20분"],
+  ["20:50–21:05", "15분"],
+  ["21:05–21:30", "25분"],
+  ["21:30–21:40", "10분"],
+  ["21:40–21:55", "15분"],
+  ["21:55–22:00", "5분"],
+];
+
 export default function YearEndParty() {
   return (
     <main className={styles.page}>
@@ -37,6 +48,21 @@ export default function YearEndParty() {
       <section className={styles.program} id="program">
         <h2>함께하는 두 시간</h2>
         <p>팀으로 즐기는 게임과 자유롭게 이야기 나눌 시간을 준비했어요. 한 해를 함께 돌아보며 송년회를 마무리합니다.</p>
+        <table className={styles.schedule}>
+          <caption>오면 알 수 있어요</caption>
+          <thead>
+            <tr><th scope="col">시간</th><th scope="col">프로그램</th><th scope="col">소요 시간</th></tr>
+          </thead>
+          <tbody>
+            {schedule.map(([time, duration], index) => (
+              <tr key={time}>
+                <th scope="row">{time}</th>
+                <td><span className={styles.hiddenProgram} data-variant={index % 3} aria-hidden="true" /><span className="sr-only">현장에서 공개</span></td>
+                <td>{duration}</td>
+              </tr>
+            ))}
+          </tbody>
+        </table>
       </section>
       <section className={styles.details} id="details">
         <h2>참여 안내</h2>
