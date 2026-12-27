@@ -187,3 +187,42 @@
   opacity: .65;
   cursor: default;
 }
+
+.schedule {
+  width: min(100%, 640px);
+  margin: 24px auto 0;
+  border-collapse: collapse;
+  font-variant-numeric: tabular-nums;
+}
+
+.schedule caption {
+  caption-side: bottom;
+  padding-top: 16px;
+  color: #ffd198;
+  font-weight: 700;
+}
+
+.schedule th, .schedule td {
+  padding: 12px 6px;
+  border-bottom: 1px solid #594032;
+}
+
+.schedule th {
+  font-weight: 650;
+}
+
+.schedule thead {
+  background: #2c2019;
+}
+
+.hiddenProgram {
+  display: inline-block;
+  width: min(70%, 110px);
+  height: .65em;
+  border-radius: 100px;
+  background: repeating-linear-gradient(90deg, #c09a77 0 9px, #76553e 9px 13px);
+  filter: blur(4px);
+}
+
+.hiddenProgram[data-variant="1"] { width: min(55%, 85px); }
+.hiddenProgram[data-variant="2"] { width: min(80%, 130px); }
