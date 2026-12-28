@@ -4,14 +4,14 @@ import Link from "next/link";
 import styles from "./page.module.css";
 
 const schedule = [
-  ["20:00–20:10", "10"],
-  ["20:10–20:30", "20"],
-  ["20:30–20:50", "20"],
-  ["20:50–21:05", "15"],
-  ["21:05–21:30", "25"],
-  ["21:30–21:40", "10"],
-  ["21:40–21:55", "15"],
-  ["21:55–22:00", "5"],
+  ["19:00–19:10", "10"],
+  ["19:10–19:30", "20"],
+  ["19:30–19:50", "20"],
+  ["19:50–20:05", "15"],
+  ["20:05–20:30", "25"],
+  ["20:30–20:40", "10"],
+  ["20:40–20:55", "15"],
+  ["20:55–21:00", "5"],
 ];
 
 export function YearEndParty({ language }: { language: "ko" | "en" }) {
@@ -42,7 +42,7 @@ export function YearEndParty({ language }: { language: "ko" | "en" }) {
         <div className={styles.heroText}>
           <p className={styles.date}><time dateTime="2026-12-31">{t("2026년 12월 31일 목요일", "Thursday, December 31, 2026")}</time></p>
           <h1 id="party-title">{t("말모임", "MALMOIM")}<br />{t("송년회", "Year-End Party")}</h1>
-          <p>{t("오후 8시–10시 · 이대 송스8 (변동 가능)", "8–10 PM · Song’s 8, Ewha (venue subject to change)")}</p>
+          <p>{t("오후 7시–9시 · 서울청년센터 은평", "7–9 PM · Seoul Youth Center Eunpyeong")}</p>
           <a className={styles.button} href="#details">{t("참가 신청", "Sign up")} <span aria-hidden="true">↓</span></a>
         </div>
       </section>
